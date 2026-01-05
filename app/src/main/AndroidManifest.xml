@@ -12,6 +12,7 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.TextTransfer"
         tools:targetApi="31">
+        <!-- Use FirstActivityJava for Java version, or replace with FirstActivityKotlin for Kotlin version -->
         <activity
             android:name=".FirstActivityJava"
             android:exported="true"
